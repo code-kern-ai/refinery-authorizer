@@ -34,7 +34,7 @@ fastapi==0.136.3
     # via -r requirements/mini-requirements.txt
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
-grpcio==1.85.0
+grpcio==1.86.0
     # via opentelemetry-exporter-otlp-proto-grpc
 h11==0.16.0
     # via
@@ -90,7 +90,7 @@ opentelemetry-util-http==0.66b0
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-packaging==26.3
+packaging==26.4
     # via opentelemetry-instrumentation
 prometheus-client==0.26.0
     # via -r requirements/requirements.in
@@ -98,11 +98,11 @@ protobuf==7.36.2
     # via
     #   googleapis-common-protos
     #   opentelemetry-proto
-pydantic==2.14.1
+pydantic==2.14.4
     # via
     #   -r requirements/mini-requirements.txt
     #   fastapi
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via
     #   -r requirements/mini-requirements.txt
     #   pydantic
@@ -135,7 +135,7 @@ urllib3==2.8.0
     # via
     #   -r requirements/mini-requirements.txt
     #   requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via -r requirements/mini-requirements.txt
-wrapt==2.5.1
+wrapt==2.5.2
     # via opentelemetry-instrumentation
